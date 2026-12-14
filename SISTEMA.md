@@ -89,6 +89,8 @@ calendario.csv        todo el calendario en una tabla
 
 **Líneas de noviembre:** Daypass y paquetes · Renueva tu Book (miércoles y domingo) · Brasa Brava (countdown y precio especial $500 la última semana) · Espacios · Hecho en B44 · “Mándanos tu proyecto por DM”.
 
+**Daypass (regla vigente, dic 2026):** lunes 10 a 18 h, hasta 3 personas, $1,500. Incluye solo Casa Roja, Casa Verde, Jardín y Casa 1904. No incluye Sala Marte ni Foro Garza. Las stories DP_b, DP_hoy y DPX_st de noviembre decían "todos los espacios": usar S_dphoy y S_dp4_v2.
+
 ---
 
 ## 6. Highlights
