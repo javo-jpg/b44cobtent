@@ -1,6 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Hand;src:url(fonts/caveat-brush.ttf)}
 @font-face{font-family:Gochi;src:url(fonts/gochi-hand.ttf)}
+@font-face{font-family:Serif;src:url(fonts/instrument-serif.ttf)}
 @font-face{font-family:Type;src:url(fonts/special-elite.ttf)}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
@@ -12,52 +13,71 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
 .tape{position:absolute;width:150px;height:46px;background:rgba(242,228,170,.82);box-shadow:0 1px 2px rgba(0,0,0,.15)}
 .hl{background:linear-gradient(180deg,transparent 18%,#F2BE30 18%,#F2BE30 86%,transparent 86%);padding:0 14px}
 .strip{position:absolute;top:0;width:122px;height:2700px;opacity:1;box-shadow:0 0 18px rgba(0,0,0,.35)}
+
+.gw{font-family:Gochi;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.5);line-height:1}
+.gc{font-family:Gochi;line-height:1}
+.serif{font-family:Serif;color:#D7262C;line-height:.9;letter-spacing:-.01em}
+.torn{background:url(br/paper.jpg) center/1080px 1920px;filter:drop-shadow(0 10px 16px rgba(0,0,0,.3))}
+svg.dd{position:absolute;overflow:visible}
+svg.dd path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 svg.st{position:absolute;overflow:visible}
 </style></head><body>
 
+
 <!-- HOOK -->
-<div id="h_tag" class="e paper" style="left:60px;top:270px;padding:16px 26px 14px">
-  <div class="tape" style="left:-30px;top:-18px;transform:rotate(-24deg)"></div>
-  <div class="type" style="font-size:34px;letter-spacing:.06em">12 · 12 · 2026 &nbsp;—&nbsp; B44 STUDIO</div>
+<div id="h_lock" class="e" style="left:90px;top:250px;display:flex;align-items:center;gap:30px">
+  <img src="a/logo-blanco.png" style="height:92px;filter:drop-shadow(0 3px 10px rgba(0,0,0,.6))">
+  <div class="gw" style="font-size:78px">x</div>
+  <img src="br/logo_caie_hd.png" style="height:120px;filter:drop-shadow(0 3px 10px rgba(0,0,0,.5))">
 </div>
 <div id="h_big" class="e" style="left:110px;top:960px">
   <div class="mont" style="font-size:250px;background:#F2BE30;padding:22px 40px 10px;box-shadow:0 14px 30px rgba(0,0,0,.3)">1 AÑO</div>
+  <svg class="dd" width="200" height="200" style="left:-90px;top:-80px"><path class="draw" data-a=".35" data-b=".7" stroke="#F2BE30" stroke-width="12" d="M70 120 L20 90 M90 80 L60 20 M130 70 L135 10"/></svg>
 </div>
 <div id="h_logo" class="e paper" style="left:420px;top:1215px;padding:18px 34px 22px 30px;display:flex;align-items:flex-end;gap:18px">
   <div class="tape" style="right:-34px;top:-16px;transform:rotate(28deg)"></div>
-  <div class="hand" style="font-size:110px">de</div>
+  <div class="gc" style="font-size:100px;color:#1E3A8A">de</div>
   <img src="br/logo_caie_hd.png" style="height:118px">
 </div>
 
-<!-- B -->
-<div id="b1" class="e" style="left:70px;top:290px">
-  <div class="hand" style="font-size:120px;text-shadow:0 3px 14px rgba(255,255,255,.55)">un año de</div>
-  <div class="mont" style="font-size:150px;margin-top:6px"><span class="hl">sueños</span></div>
-</div>
-<div id="b2" class="e paper" style="left:90px;top:1060px;padding:26px 40px 34px 36px">
-  <div class="tape" style="left:40%;top:-22px;transform:rotate(-6deg)"></div>
-  <div class="hand" style="font-size:96px">hechos a mano</div>
-  <div class="mont" style="font-size:118px;margin-top:4px">por ellos.</div>
-  <svg class="st" id="b2s" width="560" height="30" style="left:36px;bottom:12px"><path id="b2p" d="" fill="none" stroke="#D7262C" stroke-width="3.5" stroke-linejoin="round"/></svg>
+<div id="b1" class="e torn" style="left:70px;top:290px;padding:40px 56px 46px">
+  <div class="serif" style="font-size:170px">Un año</div>
+  <div class="gc" style="font-size:104px;color:#3BA55C;margin:6px 0 0 120px">de sueños</div>
+  <svg class="dd" width="120" height="110" style="right:20px;top:24px"><path class="draw" data-a="3.4" data-b="3.9" stroke="#D7262C" stroke-width="7" d="M60 100 C10 60 0 30 25 15 C42 5 55 18 60 32 C65 18 78 5 95 15 C120 30 110 60 60 100Z"/></svg>
 </div>
 
-<!-- CHAPTER 1 -->
-<div id="c1" class="e paper" style="left:52px;top:300px;padding:28px 40px 22px">
+<div id="c1" class="e paper" style="left:60px;top:1320px;padding:28px 40px 22px">
   <div class="tape" style="left:-28px;top:-12px;transform:rotate(-30deg)"></div>
   <div class="mont" style="font-size:104px">Casa<br>Chiapas</div>
 </div>
-<div id="c1s" class="e paper" style="left:330px;top:592px;padding:12px 24px;background:#1D1D1B;box-shadow:0 8px 18px rgba(0,0,0,.3)">
+<div id="c1s" class="e" style="left:330px;top:1612px;padding:12px 24px;background:#1D1D1B;box-shadow:0 8px 18px rgba(0,0,0,.3)">
   <div class="type" style="font-size:36px;color:#EFEBE0">01 — la primera casa</div>
 </div>
 
-<!-- FOTOGRAFA -->
-<div id="f1" class="e paper" style="left:480px;top:290px;padding:18px 30px 22px">
-  <div class="tape" style="left:38%;top:-20px;transform:rotate(4deg)"></div>
-  <div class="mont" style="font-size:78px">Retratos</div>
-  <div class="hand" style="font-size:72px;margin-top:2px">de la comunidad</div>
+<div id="m1" class="e" style="left:70px;top:230px">
+  <div class="gw" style="font-size:104px">el mapa de Chiapas,</div>
+  <div class="mont" style="font-size:84px;margin-top:14px;background:#EFEBE0;display:inline-block;padding:14px 22px 6px;box-shadow:0 10px 22px rgba(0,0,0,.3)">hecho con<br>sus manos.</div>
+  <svg class="dd" width="300" height="320" style="left:600px;top:170px"><path class="draw" data-a="8.8" data-b="9.4" stroke="#D7262C" stroke-width="13" d="M20 20 C140 30 230 110 220 280 M180 230 L220 285 L262 228"/></svg>
 </div>
 
-<!-- CHAPTER 2 -->
+<div id="b2" class="e paper" style="left:90px;top:1160px;padding:26px 40px 38px 36px">
+  <div class="tape" style="left:40%;top:-22px;transform:rotate(-6deg)"></div>
+  <div class="gc" style="font-size:96px;color:#1E3A8A">sus casas,</div>
+  <div class="mont" style="font-size:100px;margin-top:6px">dibujadas<br>por ellos.</div>
+  <svg class="st" width="560" height="30" style="left:36px;bottom:10px"><path id="b2p" d="" fill="none" stroke="#D7262C" stroke-width="3.5" stroke-linejoin="round"/></svg>
+</div>
+
+<div id="p1" class="e" style="left:470px;top:960px;background:#F2BE30;padding:26px 38px 30px;box-shadow:0 12px 26px rgba(0,0,0,.3)">
+  <div class="gc" style="font-size:96px;color:#1D1D1B">jugar con</div>
+  <div class="gc" style="font-size:96px;color:#1D1D1B;margin-left:40px">sus palabras</div>
+  <svg class="dd" width="200" height="200" style="left:-150px;top:150px"><path class="draw" data-a="15.6" data-b="16.1" stroke="#1E3A8A" stroke-width="9" d="M170 10 C120 40 60 80 40 170 M15 125 L38 175 L85 145"/></svg>
+</div>
+
+<div id="f1" class="e torn" style="left:360px;top:230px;padding:30px 40px 36px">
+  <div class="gc" style="font-size:116px;letter-spacing:.08em"><span style="color:#D7262C">RETRA</span><span style="color:#1E3A8A">TOS</span></div>
+  <div class="gc" style="font-size:72px;color:#3BA55C;margin-top:4px">de la comunidad</div>
+</div>
+
 <div id="c2" class="e paper" style="left:500px;top:300px;padding:28px 40px 22px">
   <div class="tape" style="right:-30px;top:-14px;transform:rotate(32deg)"></div>
   <div class="mont" style="font-size:104px">Casa<br>CAIE</div>
@@ -66,26 +86,40 @@ svg.st{position:absolute;overflow:visible}
   <div class="type" style="font-size:36px;color:#fff">02 — la segunda casa</div>
 </div>
 
-<!-- WHITEBOARD -->
-<div id="w1" class="e" style="left:64px;top:280px">
-  <div class="hand" style="font-size:118px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.55)">sus sueños,</div>
-  <div class="mont" style="font-size:96px;margin-top:8px;background:#EFEBE0;display:inline-block;padding:14px 22px 8px;box-shadow:0 10px 22px rgba(0,0,0,.3)">en sus palabras.</div>
+<div id="h2" class="e torn" style="left:470px;top:190px;padding:28px 42px 34px">
+  <div class="serif" style="font-size:128px">Todas</div>
+  <div class="gc" style="font-size:90px;color:#1E3A8A;margin-left:60px">sus manos</div>
+  <svg class="dd" width="90" height="90" style="left:-40px;bottom:-20px"><path class="draw" data-a="33.5" data-b="34" stroke="#F2BE30" stroke-width="8" d="M45 5 L52 35 L85 40 L58 55 L68 85 L45 66 L22 85 L32 55 L5 40 L38 35Z"/></svg>
 </div>
 
-<!-- BAZAR -->
+<div id="fl" class="e torn" style="left:430px;top:200px;padding:30px 44px 36px">
+  <div class="serif" style="font-size:150px">El piso,</div>
+  <div class="gc" style="font-size:80px;color:#3BA55C">lleno de sus dibujos</div>
+</div>
+
+<div id="dd" class="e" style="left:0;top:0;width:1080px;height:1920px">
+  <svg class="dd" width="200" height="200" style="left:40px;top:200px"><path class="draw sp" data-a="43.7" data-b="44.4" stroke="#F08A24" stroke-width="9"/></svg>
+  <svg class="dd" width="200" height="200" style="left:840px;top:1560px"><path class="draw sp" data-a="44.0" data-b="44.7" stroke="#F2BE30" stroke-width="9"/></svg>
+  <svg class="dd" width="200" height="200" style="left:860px;top:180px"><path class="draw" data-a="44.2" data-b="44.6" stroke="#D7262C" stroke-width="8" d="M100 10 L112 75 L180 85 L118 112 L135 180 L100 130 L65 180 L82 112 L20 85 L88 75Z"/></svg>
+</div>
+
+<div id="w1" class="e" style="left:64px;top:250px">
+  <div class="gw" style="font-size:118px">sus sueños,</div>
+  <div class="mont" style="font-size:96px;margin-top:10px;background:#EFEBE0;display:inline-block;padding:14px 22px 8px;box-shadow:0 10px 22px rgba(0,0,0,.3)">en sus palabras.</div>
+</div>
+
 <div id="z1" class="e" style="left:70px;top:760px">
   <div class="mont" style="font-size:210px;background:#1D1D1B;color:#F2BE30;padding:26px 44px 12px;box-shadow:0 14px 30px rgba(0,0,0,.35)">Bazar</div>
 </div>
 <div id="z2" class="e paper" style="left:420px;top:1010px;padding:14px 34px 22px">
   <div class="tape" style="left:-26px;top:-14px;transform:rotate(-20deg)"></div>
-  <div class="hand" style="font-size:112px;color:#D7262C">de las mamás</div>
+  <div class="gc" style="font-size:104px;color:#D7262C">de las mamás</div>
 </div>
 <div id="z3" class="e paper" style="left:70px;top:290px;padding:16px 28px">
   <div class="type" style="font-size:40px">bordado a mano,<br>puntada por puntada.</div>
 </div>
 
-<!-- GRACIAS -->
-<div id="gr" class="e" style="left:40px;top:300px;display:flex;gap:6px">
+<div id="gr" class="e" style="left:40px;top:1480px;display:flex;gap:6px">
   <div class="g paper mont" style="font-size:150px;padding:16px 10px 4px;border-bottom:12px solid #F2BE30">G</div>
   <div class="g paper mont" style="font-size:150px;padding:16px 10px 4px;border-bottom:12px solid #D7262C">R</div>
   <div class="g paper mont" style="font-size:150px;padding:16px 10px 4px;border-bottom:12px solid #1E3A8A">A</div>
@@ -94,7 +128,6 @@ svg.st{position:absolute;overflow:visible}
   <div class="g paper mont" style="font-size:150px;padding:16px 10px 4px;border-bottom:12px solid #D7262C">A</div>
   <div class="g paper mont" style="font-size:150px;padding:16px 10px 4px;border-bottom:12px solid #1E3A8A">S</div>
 </div>
-
 <!-- END CARD -->
 <div id="end" class="e" style="width:1080px;height:1920px;background:url(br/paper.jpg) center/cover">
   <svg class="st" width="1080" height="40" style="left:0;top:232px"><path id="s_top" d="" fill="none" stroke="#D7262C" stroke-width="3" stroke-linejoin="round"/></svg>
@@ -105,13 +138,14 @@ svg.st{position:absolute;overflow:visible}
     <img src="a/logo-negro.png" style="height:118px">
   </div>
   <div id="e_t1" class="e mont" style="left:70px;top:610px;font-size:92px">Gracias, CAIE,</div>
-  <div id="e_h" class="e hand" style="left:84px;top:712px;font-size:100px">por hacer a B44</div>
-  <div id="e_t2" class="e hand" style="left:330px;top:812px;font-size:100px">parte de</div>
+  <div id="e_h" class="e gc" style="color:#1E3A8A;left:84px;top:712px;font-size:100px">por hacer a B44</div>
+  <div id="e_t2" class="e gc" style="color:#1E3A8A;left:330px;top:812px;font-size:100px">parte de</div>
   <div id="e_t3" class="e mont" style="left:50px;top:950px;font-size:122px"><span class="hl">su historia.</span></div>
   <div id="e_f" class="e" style="left:470px;top:1300px">
     <div class="mont" style="font-size:40px;font-weight:800;letter-spacing:0">@caie_mx &nbsp;×&nbsp; @b44.studio</div>
     <div class="type" style="font-size:30px;margin-top:10px">primer aniversario · 12 de diciembre</div>
   </div>
+  <svg id="e_hrt" class="dd e" width="140" height="130" style="left:800px;top:790px"><path class="draw" data-a="73.6" data-b="74.1" stroke="#D7262C" stroke-width="8" d="M70 120 C10 75 0 40 30 20 C50 8 65 22 70 38 C75 22 90 8 110 20 C140 40 130 75 70 120Z"/></svg>
   <img id="e_g" class="e" src="br/jirafa_hd.png" style="left:-40px;top:0;height:640px">
 </div>
 
@@ -128,32 +162,45 @@ function zig(w,h,step){let d=`M0 ${h/2}`;let up=true;for(let x=step/2;x<=w;x+=st
 // stitches
 $('b2p').setAttribute('d',zig(560,30,22));$('s_top').setAttribute('d',zig(1080,40,26));$('s_bot').setAttribute('d',zig(1080,40,26));
 for(const id of ['b2p','s_top','s_bot']){const p=$(id),L=p.getTotalLength();p.style.strokeDasharray=L;p.dataset.L=L;p.style.strokeDashoffset=L}
+function spiral(){let d='M100 100';for(let a=0;a<6*Math.PI;a+=.2){const r=4+a*4.6;d+=` L${(100+r*Math.cos(a)).toFixed(1)} ${(100+r*Math.sin(a)).toFixed(1)}`}return d}
+document.querySelectorAll('path.sp').forEach(p=>p.setAttribute('d',spiral()));
+document.querySelectorAll('path.draw').forEach(p=>{const L=p.getTotalLength();p.dataset.L=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+function torn(el){const w=el.offsetWidth,h=el.offsetHeight;let pts=[];const j=()=>Math.random()*9;
+ for(let x=0;x<=w;x+=18)pts.push(`${x}px ${j()}px`);for(let y=0;y<=h;y+=18)pts.push(`${w-j()}px ${y}px`);
+ for(let x=w;x>=0;x-=18)pts.push(`${x}px ${h-j()}px`);for(let y=h;y>=0;y-=18)pts.push(`${j()}px ${y}px`);
+ el.style.clipPath=`polygon(${pts.join(',')})`;el.dataset.clip=el.style.clipPath}
 // element anim spec: [id, tIn, tOut, inType, rot, dx, dy]
 const S=[
- ['h_big',0.05,1.85,'pop',-5],
- ['h_logo',0.40,1.85,'pop',4],
- ['h_tag',0.65,1.85,'slideL',-3],
- ['b1',2.10,3.00,'write',-3],
- ['b2',3.05,4.70,'pop',2],
+ ['h_big',0.05,2.85,'pop',-5],
+ ['h_logo',0.40,2.85,'pop',4],
+ ['h_lock',0.70,2.85,'fadeUp',0],
+ ['b1',3.10,4.75,'pop',-3],
  ['c1',5.12,6.85,'pop',-4],
  ['c1s',5.35,6.85,'slideR',3],
- ['f1',8.62,10.35,'pop',3],
- ['c2',12.12,13.35,'pop',3],
- ['c2s',12.35,13.35,'slideR',-2],
- ['w1',17.60,19.85,'write',-2],
- ['z1',20.12,21.40,'pop',-6],
- ['z2',20.35,21.40,'pop',5],
- ['z3',21.60,22.45,'slideL',-2],
- ['gr',26.55,27.80,'none',0],
- ['end',27.98,99,'none',0],
- ['e_lock',28.30,99,'pop',-2],
- ['e_t1',28.55,99,'slideL',-2],
- ['e_h',28.80,99,'write',-3],
- ['e_t2',29.15,99,'write',2],
- ['e_t3',29.40,99,'pop',-2],
- ['e_f',29.90,99,'fadeUp',0],
+ ['m1',8.20,11.30,'write',-2],
+ ['b2',11.60,13.85,'pop',2],
+ ['p1',15.10,18.30,'pop',4],
+ ['f1',21.10,24.40,'pop',3],
+ ['c2',28.62,30.35,'pop',3],
+ ['c2s',28.85,30.35,'slideR',-2],
+ ['h2',33.10,34.85,'pop',-3],
+ ['fl',38.60,41.35,'pop',2],
+ ['dd',43.60,45.90,'none',0],
+ ['w1',55.60,58.85,'write',-2],
+ ['z1',59.12,61.40,'pop',-6],
+ ['z2',59.35,61.40,'pop',5],
+ ['z3',61.60,62.95,'slideL',-2],
+ ['gr',68.60,70.80,'none',0],
+ ['end',70.98,99,'none',0],
+ ['e_lock',71.30,99,'pop',-2],
+ ['e_t1',71.55,99,'slideL',-2],
+ ['e_h',71.80,99,'write',-3],
+ ['e_t2',72.15,99,'write',2],
+ ['e_t3',72.40,99,'pop',-2],
+ ['e_f',72.90,99,'fadeUp',0],
+ ['e_hrt',73.55,99,'none',0],
 ];
-const TR=[5.0,12.0,20.0,28.0];
+const TR=[5.0,28.5,59.0,71.0];
 // strips
 const SC=['p','p','y','p','k','p','b','p','p'];
 const host=$('strips');const strips=[];
@@ -173,17 +220,18 @@ function render(t){
   else if(typ=='write'){const w=eo((t-ti)/0.5);clip=`inset(-40px ${(1-w)*100}% -40px -40px)`;op=1}
   else if(typ=='fadeUp'){dy=40*(1-eo(p));op=clamp(p*2)}
   if(t>to){op*=1-clamp(q);dy-=60*eo(q)}
-  el.style.opacity=op;el.style.clipPath=clip;
+  el.style.opacity=op;el.style.clipPath=(clip=='none'&&el.dataset.clip)?el.dataset.clip:clip;
   el.style.transform=`translate(${dx}px,${dy}px) rotate(${rot+(typ=='none'?0:wob)}deg) scale(${sc})`;
   el.style.transformOrigin='30% 50%';
  }
  // gracias letters
- document.querySelectorAll('#gr .g').forEach((g,i)=>{const p=(t-26.55-i*0.07)/0.3;g.style.opacity=clamp(p*4);const r=[-6,4,-3,7,-5,3,-4][i];g.style.transform=`translateY(${(1-back(p))*-140}px) rotate(${r+Math.sin(t*3+i)*1.2}deg) scale(${0.5+0.5*back(p)})`});
+ document.querySelectorAll('#gr .g').forEach((g,i)=>{const p=(t-68.60-i*0.07)/0.3;g.style.opacity=clamp(p*4);const r=[-6,4,-3,7,-5,3,-4][i];g.style.transform=`translateY(${(1-back(p))*-140}px) rotate(${r+Math.sin(t*3+i)*1.2}deg) scale(${0.5+0.5*back(p)})`});
  // stitches
  const sp=(id,a,b)=>{const p=$(id);p.style.strokeDashoffset=p.dataset.L*(1-eo((t-a)/(b-a)))};
- sp('b2p',3.35,3.9);sp('s_top',28.25,29.0);sp('s_bot',28.5,29.2);
+ sp('b2p',11.9,12.45);sp('s_top',71.25,72.0);sp('s_bot',71.5,72.2);
+ document.querySelectorAll('path.draw').forEach(p=>{p.style.strokeDashoffset=p.dataset.L*(1-eo((t-p.dataset.a)/(p.dataset.b-p.dataset.a)))});
  // giraffe rise + bob
- const g=$('e_g');const gp=eo((t-29.0)/0.7);g.style.opacity=t>=29.0?1:0;g.style.transform=`translateY(${1920-gp*640+Math.sin(t*2.2)*8}px) rotate(${Math.sin(t*1.7)*1.5}deg)`;
+ const g=$('e_g');const gp=eo((t-72.0)/0.7);g.style.opacity=t>=72.0?1:0;g.style.transform=`translateY(${1920-gp*640+Math.sin(t*2.2)*8}px) rotate(${Math.sin(t*1.7)*1.5}deg)`;
  // strips
  let sv=false;
  for(const s of strips){let y=3000;
@@ -193,4 +241,6 @@ function render(t){
  return vis||sv;
 }
 window.render=render;
+let _s=7;Math.random=()=>{_s=(_s*16807)%2147483647;return _s/2147483647};
+document.fonts.ready.then(()=>document.querySelectorAll('.torn').forEach(torn));
 </script></body></html>
