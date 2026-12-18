@@ -5,7 +5,7 @@ out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1920})
     pg.goto('file:///home/claude/caie2/ov.html'); pg.wait_for_timeout(1500)
-    frames=ts if ts else [i/30 for i in range(int(76*30))]
+    frames=ts if ts else [i/30 for i in range(int(46.5*30))]
     blank=None
     for i,t in enumerate(frames):
         vis=pg.evaluate(f'render({t})')
